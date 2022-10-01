@@ -1,4 +1,10 @@
 ## Table of Contents
+- [Proposed Project](#proposed-project)
+- [Date Produced](#date-produced)
+- [Background](#background)
+- [Business Need/Opportunity](#business-needopportunity)
+- [Cost-Benefit Analysis](#cost-benefit-analysis)
+- [Recommendation](#recommendation)
 
 ## Proposed Project
 
