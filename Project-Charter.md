@@ -1,4 +1,4 @@
-Table of Contents:
+## Table of Contents:
 - [Project Name](#project-name)
 - [Date Produced](#date-produced)
 - [Project Goals](#project-goals)
