@@ -1,4 +1,14 @@
-# Project Charter Documentation
+Table of Contents:
+- [Project Name](#project-name)
+- [Date Produced](#date-produced)
+- [Project Goals](#project-goals)
+- [Project Objectives](#project-objectives)
+- [Project Budget](#project-budget)
+- [Project Sponsor](#project-sponsor)
+- [Project Manager](#project-manager)
+- [Additional Key Project Stakeholders](#additional-key-project-stakeholders)
+- [Overall Project Milestones](#overall-project-milestones)
+- [Overall Project Risks](#overall-project-risks)
 
 ## Project Name
 
@@ -52,7 +62,7 @@ TBD 🚧 (_**We are currently in the process of reaching out to podiatrists at t
 ### December 1, 2022 - Milestone 3
 
 * Implement results based on the questionnaire answers. Either manually (yikes) or with a search engine API. 
-* Develop the app for IPhone
+* Develop the app for iPhone
 
 ### December 31, 2022 - Milestone 4
 
