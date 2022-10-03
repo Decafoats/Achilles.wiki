@@ -38,7 +38,7 @@ TBD 🚧
 
 ## Project Manager 
 
-TBD 🚧
+Christine Chan & Tim Maciag
 
 ## Additional Key Project Stakeholders
 
