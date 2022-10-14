@@ -1,6 +1,6 @@
 ⤴ [Home](https://github.com/Decafoats/Achilles/wiki)  
 ⤴ [Business Case](https://github.com/Decafoats/Achilles/wiki/Business-Case)  
-⤴ [Lo-Fi & Hi-Fi Designs](https://github.com/Decafoats/Achilles/wiki/Low-Fi-&-Hi-Fi-Designs)
+⤴ [Lo-Fi & Hi-Fi Designs](https://github.com/Decafoats/Achilles/wiki/Low-Fi-&-Hi-Fi-Designs)  
 ⤴ [Project Charter](https://github.com/Decafoats/Achilles/wiki/Project-Charter)  
 ⤴ [Project Requirements](https://github.com/Decafoats/Achilles/wiki/Project-Requirements)  
 ⤴ [Project Scope Statement](https://github.com/Decafoats/Achilles/wiki/Project-Scope-Statement)  
