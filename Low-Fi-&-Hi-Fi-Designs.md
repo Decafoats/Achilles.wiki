@@ -10,7 +10,7 @@
 We used Adobe Xd for our Hi-Fi design. Below are the files of the product:
 - [Ense 400 High fidelity.zip](https://github.com/Decafoats/Achilles/files/9789966/Ense.400.High.fidelity.zip)
 - [Color Hunt Palette](https://user-images.githubusercontent.com/55845777/195942406-30372fed-ab60-46aa-af2e-593654b55c43.png)
-- [Color shoice](https://user-images.githubusercontent.com/55845777/195942428-115d941d-28e1-4738-8367-ae413175a095.jpg)
+- [Color choice](https://user-images.githubusercontent.com/55845777/195942428-115d941d-28e1-4738-8367-ae413175a095.jpg)
 - [Colors ](https://user-images.githubusercontent.com/55845777/195942460-0b8bf468-55b4-43b3-b31c-858d14ef4188.jpg)
 
 
