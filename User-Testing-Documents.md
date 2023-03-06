@@ -1,5 +1,3 @@
-# User Testing Documents
-
 This wiki page outlines the feedback and testing results from various users.
 
 ## High Fidelity User Testing
