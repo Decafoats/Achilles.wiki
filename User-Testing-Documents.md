@@ -1,5 +1,9 @@
 This wiki page outlines the feedback and testing results from various users.
 
+## Table of Contents:
+- [High-Fidelity User Testing](#high-fidelity-user-testing)
+- [Application Pre-Release User Testing](#application-pre-release-user-testing)
+
 ## High-Fidelity User Testing
 
 | Version | Name    | Feedback                                                                                                                             | Developer Response                                                                                                                           |
