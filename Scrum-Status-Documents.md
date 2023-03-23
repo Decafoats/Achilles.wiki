@@ -13,4 +13,10 @@
 # Bazaar Day #2 (Jan 12, 2023)
 - [Achilles - Bazzar #2.pdf](https://github.com/Decafoats/Achilles/files/10428197/Achilles.-.Bazzar.2.pdf)
 
+# Scrum #4 (Feb 3, 2023)
+> ℹ No slides for this scrum.
+
+# Scrum #5 (Mar 10, 2023)
+- [Achilles Scrum #5.pdf](https://github.com/Decafoats/Achilles/files/11054985/Achilles.-Scrum.5.pdf)
+
 
