@@ -14,7 +14,7 @@ This wiki page outlines the feedback and testing results from various users.
 
 ### High Fidelity Report
 
-    After performing two rounds of user testing, several areas of improvement were discovered. These areas included: the layout
+After performing two rounds of user testing, several areas of improvement were discovered. These areas included: the layout
 and colour of the application, the flow of the application and user intentions. These issues have been resolved by updating the colour
 scheme and adding additional maneuverability within the application. To ensure the Achilles application has a professional look and
 feel, we have implemented a natural blues colour palette, providing a smoother user experience. We chose blue
@@ -36,7 +36,7 @@ implemented within the code.
 
 ### Application User Testing Report
 
-    The feedback received during the mock tradeshow was instrumental. The testing involved individuals such as software
+The feedback received during the mock tradeshow was instrumental. The testing involved individuals such as software
 students, professors, and Tradeshow attendees. The user testing aimed to identify areas that need improvement to enhance
 the user experience. The feedback we received varied from application-specific questions to User Interface design.
 
@@ -56,6 +56,6 @@ Here are some of the common themes within our feedback.
 
 <!-- end of the list -->
 
-    Overall, the feedback received from users during the tradeshow provided valuable insights into areas we need to focus on.
+Overall, the feedback received from users during the tradeshow provided valuable insights into areas we need to focus on.
 We plan on using the feedback collected to improve our application so it is more user-focused and provide the best experience
 possible.
