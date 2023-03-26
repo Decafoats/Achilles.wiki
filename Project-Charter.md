@@ -20,15 +20,15 @@ September 28, 2022
 
 ## Project Goals
 
-The goal of Achilles is to create a layer of abstraction between podiatrists and regular people when it comes to diagnosing their feet' health. We want to create an app that introduces a more straightforward way to maintain and perform routine checkups on the health of one's feet. With our project, users can diagnose their feet problems or be referred to a professional when matters are more serious—all in the hopes that they can catch feet issues early on and prevent them from getting worse. 
+The goal of Achilles is to create a layer of abstraction between podiatrists and regular people when it comes to diagnosing their feet' health. We want to create an app that introduces a more straightforward way to maintain and perform routine checkups on the health of one's feet. With our project, users can diagnose their feet problems or be referred to a professional when matters are more serious—all in the hopes that they can catch feet issues early on and prevent them from worsening. 
 
 ## Project Objectives
 
-Develop a cross-platform mobile app in React Native and NodeJs that includes a short questionnaire. The questionnaire consists of a list of questions that allow the user to describe and narrow down the feet problems they are experiencing. After the questionnaire, the users also can snap a photo of their feet. That picture will be analyzed by an object-detection AI to identify physical abnormalities. After the complete analysis, the user will come to a results page to see the root problem and some suggested preventive or treatment methods. 
+Develop a cross-platform mobile app in React Native and NodeJs, including a short questionnaire. The questionnaire consists of a list of questions that allow the user to describe and narrow down the feet problems they are experiencing. After the questionnaire, the users also can snap a photo of their feet. That picture will be analyzed by an object-detection AI to identify physical abnormalities. After the complete analysis, the user will come to a results page to see the root problem and some suggested preventive or treatment methods. 
 
 ## Project Budget
 
-As two full-time students, our budget is relatively small. That said, we do not anticipate this project requiring a large sum of monetary support for it to come to fruition.
+As two full-time students, our budget is relatively small. That said, we do not anticipate this project requiring a large sum of monetary support to come to fruition.
 
 However, the budget for this project is **1,000.00**.
 
@@ -38,11 +38,14 @@ TBD 🚧
 
 ## Project Manager 
 
-Christine Chan & Tim Maciag
+* [Dr. Christine Chan](https://www.uregina.ca/engineering/faculty-staff/faculty/chan-christine.html)
+* [Dr. Tim Maciag](https://www.maciag.ca/)
 
 ## Additional Key Project Stakeholders
 
-TBD 🚧 (_**We are currently in the process of reaching out to podiatrists at the University of Regina and the city of Regina as a whole.**_)
+<img src="https://user-images.githubusercontent.com/55845777/227799981-97b81da7-bb2c-475f-aa8a-d8e10a047a57.png"  width="15%">  
+
+**Dr. Mino Deiana** at the [Regina Family Foot Clinic](https://reginafamilyfoot.com/about-us/)
 
 ## Overall Project Milestones
 
