@@ -26,6 +26,25 @@
 
 # Table of Contents
 
+1. [Project Expectations](#10-project-expectations)
+    1. [Expected Purpose and Objectives](#11-expected-purpose-and-objectives)
+    2. [Expected Stakeholders and Project Audience](#12-expected-stakeholders-and-project-audience)
+    3. [Expected Timeline and Milestones](#13-expected-timeline-and-milestones)
+2. [Project Results](#20-project-results)
+    1. [Actual Purpose and Objectives](#21-actual-purpose-and-objectives)
+    2. [Actual Stakeholders and Project Audience](#22-actual-stakeholders-and-project-audience)
+    3. [Actual Timeline and Achievements](#23-actual-timeline-and-achievements)
+3. [Group Reflection](#30-group-reflection)
+    1. [Where We Excelled](#31-where-we-excelled)
+    2. [Where We Fell Short](#32-where-we-fell-short)
+    3. [Lessons Learned](#33-lessons-learned)
+4. [Closing Remarks](#40-closing-remarks)
+    1. [Importance of a Dataset](#41-importance-of-a-dataset)
+    2. [Importance of Industry Expert](#42-importance-of-industry-expert)
+    3. [Importance of Mentorship](#43-importance-of-mentorship)
+    4. [Being Creative and Having Passion in Our Work](#44-being-creative-and-having-passion-in-our-work)
+    5. [Acknowledgements](#45-acknowledgements)
+
 # 1.0 Project Expectations
 ## 1.1 Expected Purpose and Objectives
 
