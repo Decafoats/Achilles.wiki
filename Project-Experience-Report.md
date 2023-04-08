@@ -120,3 +120,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We also want to sincerely thank Dr. Christine Chan and Ph.D. Student Alex Wong, our project mentor, for their valuable guidance and expertise. Their knowledge and insights in the field have been instrumental in navigating through complex issues and challenges revolving around AI. Their patience, understanding, and commitment to our success are appreciated.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Furthermore, we thank Dr. Mino Deiana, our knowledge expert, for his invaluable contributions to this project. His real-world expertise and insights have deepened our understanding of the field of podiatry and truly enhanced our project outcomes. We are grateful for his dedicated time and effort to our project.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Finally, we thank our family and friends who supported us with needed feedback, suggestions, and, most importantly, snacks.  
+
+***
+
+# Report in PDF File Format:
+- [Achilles Project Experience Report.pdf](https://github.com/Decafoats/Achilles/files/11182161/Achilles.Project.Experience.Report.pdf)
+
