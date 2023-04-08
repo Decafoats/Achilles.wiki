@@ -13,7 +13,7 @@
   </a>
 </div>
 
-<div style="text-align: center;">
+<div align="center" style="text-align: center;">
   <h1 style="font-size: 30px;">Project Experience Report</h1>
   <p style="font-size: 20px; line-height: 1;">ENSE 400/477: SSE Capstone</p>
   <p style="font-size: 15px; line-height: 1;">Ahras Ali</p>
